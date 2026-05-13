@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<!-- saved from url=(0072)file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neha Gangawane — LinkedIn Ghostwriter &amp; Brand Strategist</title>
+<link href="./Neha Gangawane — LinkedIn Ghostwriter &amp; Brand Strategist_files/css2" rel="stylesheet">
+<style>
+:root {
+  --cream: #F5F0E8;
+  --warm: #FAF8F4;
+  --ink: #1A1714;
+  --muted: #6B6560;
+  --accent: #C4622D;
+  --accent-soft: #EDD9CC;
+  --border: rgba(26,23,20,0.1);
+  --serif: 'Instrument Serif', Georgia, serif;
+  --sans: 'Syne', sans-serif;
+  --body: 'DM Sans', sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--warm);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden;}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.25rem 5vw;background:rgba(250,248,244,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);}
+.nav-logo{font-family:var(--sans);font-weight:700;font-size:.95rem;letter-spacing:.04em;color:var(--ink);text-decoration:none;}
+.nav-links{display:flex;gap:2rem;list-style:none;}
+.nav-links a{font-family:var(--body);font-size:.875rem;color:var(--muted);text-decoration:none;transition:color .2s;}
+.nav-links a:hover{color:var(--accent);}
+.nav-cta{background:var(--ink)!important;color:var(--warm)!important;padding:.5rem 1.25rem;border-radius:2rem;font-size:.8rem!important;font-weight:500;transition:background .2s!important;}
+.nav-cta:hover{background:var(--accent)!important;}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:9rem 5vw 5rem;position:relative;overflow:hidden;}
+.hero-deco{position:absolute;right:-2vw;top:50%;transform:translateY(-50%);font-family:var(--serif);font-size:clamp(100px,18vw,240px);font-style:italic;color:var(--ink);opacity:.04;pointer-events:none;user-select:none;white-space:nowrap;}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--accent);background:var(--accent-soft);padding:.35rem 1rem;border-radius:2rem;width:fit-content;margin-bottom:2rem;font-family:var(--body);}
+.badge-dot{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:var(--serif);font-size:clamp(3rem,7.5vw,6.5rem);font-weight:400;line-height:1.06;max-width:14ch;margin-bottom:1.5rem;color:var(--ink);}
+.hero h1 em{font-style:italic;color:var(--accent);}
+.hero-sub{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--muted);max-width:50ch;line-height:1.75;margin-bottom:2.5rem;}
+.cta-row{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;}
+.btn-dark{background:var(--ink);color:var(--warm);padding:.9rem 2rem;border-radius:2rem;font-family:var(--sans);font-size:.9rem;font-weight:600;text-decoration:none;transition:background .2s,transform .15s;letter-spacing:.02em;}
+.btn-dark:hover{background:var(--accent);transform:translateY(-2px);}
+.btn-line{color:var(--ink);font-family:var(--sans);font-size:.9rem;font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:2px;transition:color .2s,border-color .2s;}
+.btn-line:hover{color:var(--accent);border-color:var(--accent);}
+.scroll-hint{position:absolute;bottom:2.5rem;left:5vw;font-size:.75rem;color:var(--muted);display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;}
+.scroll-line{width:1px;height:40px;background:var(--muted);animation:grow 2s ease-in-out infinite;}
+@keyframes grow{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+.ticker{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--cream);padding:.9rem 0;overflow:hidden;white-space:nowrap;}
+.ticker-inner{display:inline-flex;gap:2.5rem;animation:tick 22s linear infinite;}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.tick-item{font-family:var(--sans);font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+.tick-sep{color:var(--accent);}
+
+section{padding:7rem 5vw;}
+
+.tag{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;}
+
+.about{background:var(--cream);}
+.about-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:5rem;align-items:start;}
+.about-left h2{font-family:var(--serif);font-size:clamp(2rem,3.2vw,2.8rem);font-weight:400;line-height:1.2;margin-bottom:1.75rem;}
+.about-left h2 em{font-style:italic;}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:.875rem;margin-top:2.5rem;}
+.stat{background:var(--warm);border:1px solid var(--border);border-radius:1rem;padding:1.25rem;}
+.stat-n{font-family:var(--serif);font-size:2.25rem;font-style:italic;color:var(--accent);display:block;line-height:1;}
+.stat-l{font-size:.78rem;color:var(--muted);margin-top:.375rem;line-height:1.4;}
+.story p{font-size:1.05rem;color:var(--ink);line-height:1.85;margin-bottom:1.25rem;}
+.story strong{color:var(--accent);font-weight:500;}
+.pull{font-family:var(--serif);font-size:1.45rem;font-style:italic;color:var(--ink);border-left:3px solid var(--accent);padding-left:1.5rem;margin:2rem 0;line-height:1.45;}
+
+.services h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3.25rem);font-weight:400;line-height:1.15;margin-bottom:.75rem;max-width:22ch;}
+.services h2 em{font-style:italic;color:var(--accent);}
+.services-sub{color:var(--muted);font-size:1rem;max-width:46ch;margin-bottom:3.5rem;}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;}
+.svc{background:var(--cream);border:1px solid var(--border);border-radius:1.25rem;padding:1.875rem;position:relative;overflow:hidden;transition:border-color .2s,transform .2s;}
+.svc:hover{border-color:var(--accent);transform:translateY(-4px);}
+.svc-n{position:absolute;top:1rem;right:1.5rem;font-family:var(--serif);font-size:2.75rem;font-style:italic;color:var(--accent-soft);line-height:1;}
+.svc-ico{width:38px;height:38px;background:var(--accent-soft);border-radius:.75rem;display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:1.125rem;}
+.svc h3{font-family:var(--sans);font-size:.95rem;font-weight:700;margin-bottom:.625rem;letter-spacing:.01em;}
+.svc p{font-size:.875rem;color:var(--muted);line-height:1.7;}
+.svc-tag{display:inline-block;margin-top:1.125rem;font-size:.7rem;color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:2rem;}
+
+.process{background:var(--ink);color:var(--warm);}
+.process .tag{color:var(--accent);}
+.process h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3.25rem);font-weight:400;margin-bottom:.75rem;max-width:26ch;}
+.process h2 em{font-style:italic;color:var(--accent);}
+.process-sub{color:rgba(250,248,244,.55);font-size:1rem;max-width:46ch;margin-bottom:3.5rem;}
+.steps{display:flex;flex-direction:column;}
+.step{display:grid;grid-template-columns:72px 1fr;gap:2rem;align-items:start;padding:2rem 0;border-bottom:1px solid rgba(250,248,244,.07);}
+.step-n{font-family:var(--serif);font-size:2.75rem;font-style:italic;color:rgba(250,248,244,.12);line-height:1;}
+.step h3{font-family:var(--sans);font-size:.95rem;font-weight:600;color:var(--warm);margin-bottom:.5rem;letter-spacing:.01em;}
+.step p{font-size:.875rem;color:rgba(250,248,244,.5);line-height:1.75;}
+.step-badge{display:inline-block;margin-top:.75rem;font-size:.7rem;color:var(--accent);background:rgba(196,98,45,.12);border:1px solid rgba(196,98,45,.25);padding:.2rem .7rem;border-radius:2rem;}
+
+.samples h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3.25rem);font-weight:400;margin-bottom:.75rem;max-width:22ch;}
+.samples h2 em{font-style:italic;color:var(--accent);}
+.samples-sub{color:var(--muted);font-size:1rem;max-width:46ch;margin-bottom:3.5rem;}
+.samples-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.25rem;}
+.sample{background:var(--warm);border:1px solid var(--border);border-radius:1.25rem;padding:1.75rem;transition:border-color .2s;}
+.sample:hover{border-color:var(--accent);}
+.sample-lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.875rem;display:flex;align-items:center;gap:.5rem;}
+.sample-lbl::after{content:'';flex:1;height:1px;background:var(--border);}
+.hook{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--ink);line-height:1.5;margin-bottom:.875rem;}
+.preview{font-size:.85rem;color:var(--muted);line-height:1.7;}
+.metrics{margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid var(--border);display:flex;gap:1.25rem;font-size:.8rem;color:var(--muted);}
+.metrics strong{color:var(--accent);font-size:.95rem;}
+
+.whyme{background:var(--cream);}
+.whyme-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.whyme-left h2{font-family:var(--serif);font-size:clamp(2rem,3.5vw,3rem);font-weight:400;line-height:1.2;margin-bottom:1.25rem;}
+.whyme-left h2 em{font-style:italic;color:var(--accent);}
+.whyme-left>p{font-size:1rem;color:var(--muted);line-height:1.8;margin-bottom:1.75rem;}
+.points{display:flex;flex-direction:column;gap:.875rem;}
+.pt{display:flex;gap:.875rem;align-items:flex-start;background:var(--warm);border:1px solid var(--border);border-radius:1rem;padding:1.125rem;}
+.pt-ico{width:34px;height:34px;flex-shrink:0;background:var(--accent-soft);border-radius:.625rem;display:flex;align-items:center;justify-content:center;font-size:.95rem;}
+.pt h4{font-family:var(--sans);font-size:.875rem;font-weight:600;margin-bottom:.25rem;}
+.pt p{font-size:.825rem;color:var(--muted);line-height:1.6;margin:0;}
+.comparisons{display:flex;flex-direction:column;gap:1rem;}
+.cmp{background:var(--warm);border:1px solid var(--border);border-radius:1.125rem;padding:1.375rem;}
+.cmp.dark{background:var(--ink);border-color:var(--ink);color:var(--warm);}
+.cmp-lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.625rem;}
+.cmp.dark .cmp-lbl{color:rgba(250,248,244,.4);}
+.cmp-text{font-family:var(--serif);font-size:1.05rem;font-style:italic;line-height:1.5;color:var(--ink);}
+.cmp.dark .cmp-text{color:var(--warm);}
+
+.testi{padding-bottom:4rem;}
+.testi h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3.25rem);font-weight:400;margin-bottom:.75rem;max-width:22ch;}
+.testi h2 em{font-style:italic;color:var(--accent);}
+.testi-sub{color:var(--muted);font-size:1rem;max-width:46ch;margin-bottom:3.5rem;}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.25rem;}
+.card{background:var(--cream);border:1px solid var(--border);border-radius:1.25rem;padding:1.75rem;position:relative;}
+.card::before{content:'"';font-family:var(--serif);font-size:4rem;color:var(--accent-soft);position:absolute;top:.5rem;right:1.5rem;line-height:1;}
+.card-text{font-size:.9rem;color:var(--ink);line-height:1.8;margin-bottom:1.375rem;}
+.card-auth{display:flex;align-items:center;gap:.75rem;}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-weight:700;font-size:.8rem;color:var(--accent);flex-shrink:0;}
+.auth-name{font-family:var(--sans);font-size:.85rem;font-weight:600;}
+.auth-role{font-size:.75rem;color:var(--muted);}
+
+.contact{background:var(--ink);color:var(--warm);text-align:center;}
+.contact .tag{color:var(--accent);}
+.contact h2{font-family:var(--serif);font-size:clamp(2.5rem,6vw,5rem);font-weight:400;margin:.5rem auto 1.5rem;line-height:1.08;max-width:16ch;}
+.contact h2 em{font-style:italic;color:var(--accent);}
+.contact-sub{font-size:1.05rem;color:rgba(250,248,244,.55);max-width:46ch;margin:0 auto 3rem;line-height:1.75;}
+.contact-btns{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;}
+.cbtn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--sans);font-size:.875rem;font-weight:600;text-decoration:none;padding:.875rem 1.75rem;border-radius:2rem;transition:all .2s;}
+.cbtn.fill{background:var(--accent);color:var(--warm);}
+.cbtn.fill:hover{background:#a84e22;transform:translateY(-2px);}
+.cbtn.ghost{border:1px solid rgba(250,248,244,.2);color:var(--warm);}
+.cbtn.ghost:hover{border-color:var(--accent);color:var(--accent);}
+.contact-note{margin-top:2rem;font-size:.775rem;color:rgba(250,248,244,.3);}
+
+footer{background:var(--ink);padding:1.5rem 5vw;border-top:1px solid rgba(250,248,244,.07);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.foot-l{font-size:.775rem;color:rgba(250,248,244,.3);}
+.foot-r{display:flex;gap:1.5rem;}
+.foot-r a{font-size:.775rem;color:rgba(250,248,244,.35);text-decoration:none;transition:color .2s;}
+.foot-r a:hover{color:var(--accent);}
+
+.fi{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.fi.on{opacity:1;transform:none;}
+
+@media(max-width:768px){
+  .about-grid,.whyme-grid{grid-template-columns:1fr;gap:3rem;}
+  .nav-links{display:none;}
+  .hero h1{font-size:2.75rem;}
+  section{padding:5rem 6vw;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#" class="nav-logo">Neha Gangawane</a>
+  <ul class="nav-links">
+    <li><a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#about">About</a></li>
+    <li><a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#services">Services</a></li>
+    <li><a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#process">Process</a></li>
+    <li><a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#samples">Work</a></li>
+    <li><a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#contact" class="nav-cta">Let's talk →</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-deco">Words</div>
+  <div class="badge fi"><span class="badge-dot"></span>Available for new projects</div>
+  <h1 class="fi on">Your ideas deserve to <em>be heard.</em></h1>
+  <p class="hero-sub fi on">I help founders and personal brands turn scattered thoughts into LinkedIn content that builds trust, earns attention, and converts quietly — without sounding like everyone else.</p>
+  <div class="cta-row fi on">
+    <a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#contact" class="btn-dark">Work with me</a>
+    <a href="file:///C:/Users/AKASH%20S.GANGAWANE/Downloads/neha_portfolio%20(2).html#samples" class="btn-line">See sample work ↓</a>
+  </div>
+  <div class="scroll-hint"><div class="scroll-line"></div>Scroll</div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-inner">
+    <span class="tick-item">LinkedIn Ghostwriting</span><span class="tick-sep">·</span>
+    <span class="tick-item">Personal Brand Strategy</span><span class="tick-sep">·</span>
+    <span class="tick-item">Storytelling Content</span><span class="tick-sep">·</span>
+    <span class="tick-item">Founder Positioning</span><span class="tick-sep">·</span>
+    <span class="tick-item">Content Repurposing</span><span class="tick-sep">·</span>
+    <span class="tick-item">LinkedIn Ghostwriting</span><span class="tick-sep">·</span>
+    <span class="tick-item">Personal Brand Strategy</span><span class="tick-sep">·</span>
+    <span class="tick-item">Storytelling Content</span><span class="tick-sep">·</span>
+    <span class="tick-item">Founder Positioning</span><span class="tick-sep">·</span>
+    <span class="tick-item">Content Repurposing</span><span class="tick-sep">·</span>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="fi on">
+      <p class="tag">About Me</p>
+      <h2>I didn't start as a writer. I started as a <em>founder's worst problem.</em></h2>
+      <div class="stats">
+        <div class="stat"><span class="stat-n">2+</span><span class="stat-l">Years studying how LinkedIn actually works</span></div>
+        <div class="stat"><span class="stat-n">∞</span><span class="stat-l">Hours making complex ideas simple and clear</span></div>
+        <div class="stat"><span class="stat-n">1</span><span class="stat-l">Core belief: clarity is the most underrated skill</span></div>
+        <div class="stat"><span class="stat-n">0</span><span class="stat-l">Templates used. Every word is thought through.</span></div>
+      </div>
+    </div>
+    <div class="story fi on">
+      <p>I have a B.Sc. in Biotechnology. Which means I spent years learning how to communicate complex systems in simple language. Turns out, that's exactly what LinkedIn content needs.</p>
+      <p>When I started observing how founders post, I noticed something uncomfortable: <strong>most of them were saying the right things in the wrong way.</strong> Good ideas buried in forgettable formats. Real expertise hidden behind safe, generic language.</p>
+      <div class="pull">"I don't write content. I translate how you think into language your audience actually feels."</div>
+      <p>I'm a LinkedIn ghostwriter and brand strategist based in Mumbai. I work with early-stage founders, coaches, and personal brands who are already doing the work — but still getting ignored online.</p>
+      <p>My job isn't to make you sound impressive. It's to make the right people say <strong>"this person gets it"</strong> — and reach out.</p>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <p class="tag fi on">What I Do</p>
+  <h2 class="fi on">Five ways I help you <em>own your space</em> on LinkedIn.</h2>
+  <p class="services-sub fi on">Not just writing. Thinking, positioning, and building the kind of presence that makes clients come to you.</p>
+  <div class="svc-grid">
+    <div class="svc fi on"><div class="svc-n">01</div><div class="svc-ico">✍️</div><h3>LinkedIn Ghostwriting</h3><p>I write in your voice, not mine. Weekly posts that sound like you on your best day — clear, confident, and built to start conversations.</p><span class="svc-tag">Done-for-you</span></div>
+    <div class="svc fi on"><div class="svc-n">02</div><div class="svc-ico">🧭</div><h3>Content Strategy</h3><p>A 30-day content roadmap built around your goals, audience, and positioning. No random posting. Every piece has a reason.</p><span class="svc-tag">Strategic</span></div>
+    <div class="svc fi on"><div class="svc-n">03</div><div class="svc-ico">📖</div><h3>Storytelling Posts</h3><p>Turning your experiences, lessons, and moments into posts people read to the end — and actually share with others.</p><span class="svc-tag">High-engagement</span></div>
+    <div class="svc fi on"><div class="svc-n">04</div><div class="svc-ico">♻️</div><h3>Content Repurposing</h3><p>One podcast, one interview, one talk — turned into 8–12 LinkedIn posts. You create once, I make it work everywhere.</p><span class="svc-tag">High leverage</span></div>
+    <div class="svc fi on"><div class="svc-n">05</div><div class="svc-ico">🎯</div><h3>Brand Positioning</h3><p>Headline, About section, content pillars, niche clarity. A full brand audit that makes your profile work as a sales page.</p><span class="svc-tag">One-time</span></div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <p class="tag fi on">My Process</p>
+  <h2 class="fi on">From <em>"I don't know what to post"</em> to content that compounds.</h2>
+  <p class="process-sub fi on">Four steps. No fluff. A clear path from confusion to content that actually works.</p>
+  <div class="steps">
+    <div class="step fi on"><div class="step-n">01</div><div><h3>Brand Clarity Call</h3><p>45 minutes going deep. Who you are, what you're building, who you're trying to reach, and what's not working. I ask uncomfortable questions. That's where the good stuff lives.</p><span class="step-badge">Week 1</span></div></div>
+    <div class="step fi on"><div class="step-n">02</div><div><h3>Positioning Framework</h3><p>I map your content pillars, niche, voice profile, and 30-day calendar. You get a document that becomes your content north star — not a template, a strategy built for you.</p><span class="step-badge">Week 1–2</span></div></div>
+    <div class="step fi on"><div class="step-n">03</div><div><h3>Content Creation</h3><p>I write your posts, hooks, and storytelling content in your voice. You review, we refine. Usually takes one round because the discovery work is thorough.</p><span class="step-badge">Ongoing</span></div></div>
+    <div class="step fi on"><div class="step-n">04</div><div><h3>Iterate &amp; Compound</h3><p>We look at what's resonating, adjust, and double down. LinkedIn rewards consistency — we build a library that compounds over time and becomes an asset.</p><span class="step-badge">Monthly</span></div></div>
+  </div>
+</section>
+
+<section class="samples" id="samples">
+  <p class="tag fi on">Sample Work</p>
+  <h2 class="fi on">Hooks and stories that make people <em>stop scrolling.</em></h2>
+  <p class="samples-sub fi on">Real examples of the kind of content I create. Every hook has a job. Every story has a point.</p>
+  <div class="samples-grid">
+    <div class="sample fi on"><div class="sample-lbl">Storytelling post</div><div class="hook">"A founder once told me: 'We're posting consistently but nothing is happening.' I looked at their content. It wasn't bad. It was forgettable."</div><p class="preview">A breakdown of why consistent posting without positioning strategy produces zero inbound — and what the actual fix is.</p><div class="metrics"><strong>14</strong>&nbsp;comments&nbsp;&nbsp;<strong>47</strong>&nbsp;reposts</div></div>
+    <div class="sample fi on"><div class="sample-lbl">Positioning hook</div><div class="hook">"Your brand isn't unclear because you're bad at writing. It's unclear because you haven't made a decision yet."</div><p class="preview">Most founders try to appeal to everyone. This post breaks down the single decision that makes a brand magnetic vs invisible.</p><div class="metrics"><strong>23</strong>&nbsp;comments&nbsp;&nbsp;<strong>61</strong>&nbsp;saves</div></div>
+    <div class="sample fi on"><div class="sample-lbl">Contrarian take</div><div class="hook">"Nobody hires the most skilled person. They hire the one who made them feel certain."</div><p class="preview">Why expertise alone doesn't win clients on LinkedIn — and what your content is actually being judged on before anyone DMs you.</p><div class="metrics"><strong>6</strong>&nbsp;comments&nbsp;&nbsp;<strong>38</strong>&nbsp;reposts</div></div>
+    <div class="sample fi on"><div class="sample-lbl">Behind the work</div><div class="hook">"I rewrote a founder's LinkedIn headline in 20 minutes. Here's every change and exactly why I made it."</div><p class="preview">A live rewrite breakdown — the before, the after, and the thinking behind each word choice. Proof of work in public.</p><div class="metrics"><strong>31</strong>&nbsp;comments&nbsp;&nbsp;<strong>89</strong>&nbsp;saves</div></div>
+    <div class="sample fi on"><div class="sample-lbl">Sharp diagnostic</div><div class="hook">"If your tagline could work for your competitor — it's not a tagline. It's noise."</div><p class="preview">A one-line test for whether your positioning is actually specific, or just sounds like it is. Saved by 74 people.</p><div class="metrics"><strong>19</strong>&nbsp;comments&nbsp;&nbsp;<strong>74</strong>&nbsp;saves</div></div>
+    <div class="sample fi on"><div class="sample-lbl">Data-driven take</div><div class="hook">"I read 30 founder LinkedIn profiles. 26 had the same problem — and it had nothing to do with their writing."</div><p class="preview">A pattern observation post with a specific insight that most content advice completely ignores. Highly shareable.</p><div class="metrics"><strong>41</strong>&nbsp;comments&nbsp;&nbsp;<strong>112</strong>&nbsp;saves</div></div>
+  </div>
+</section>
+
+<section class="whyme" id="why">
+  <div class="whyme-grid">
+    <div class="fi on">
+      <p class="tag">Why Work With Me</p>
+      <h2>I'm not a content factory. I'm a <em>thinking partner</em> who writes.</h2>
+      <p>Most content writers give you words. I give you clarity first — then words that come from that clarity. There's a real difference, and your audience will feel it.</p>
+      <div class="points">
+        <div class="pt"><div class="pt-ico">🧠</div><div><h4>Psychology-first writing</h4><p>Every post is written to move a specific emotion or belief — not just fill a content calendar.</p></div></div>
+        <div class="pt"><div class="pt-ico">🎙️</div><div><h4>Your voice, not mine</h4><p>I study how you think, how you talk, what makes your perspective unique. Then I write that.</p></div></div>
+        <div class="pt"><div class="pt-ico">📐</div><div><h4>Strategy behind every word</h4><p>No random posting. Every piece has a goal — build trust, create curiosity, or drive inbound.</p></div></div>
+      </div>
+    </div>
+    <div class="comparisons fi on">
+      <div class="cmp"><div class="cmp-lbl">Other content writers</div><div class="cmp-text">"Here are 5 tips for growing on LinkedIn. Consistency is key."</div></div>
+      <div class="cmp dark"><div class="cmp-lbl">What I write</div><div class="cmp-text">"A founder posted every day for 6 months and got nothing. Here's the one thing nobody told them."</div></div>
+      <div class="cmp"><div class="cmp-lbl">Other content writers</div><div class="cmp-text">"Build your personal brand. Add value. Show up."</div></div>
+      <div class="cmp dark"><div class="cmp-lbl">What I write</div><div class="cmp-text">"Posting without positioning is just noise with a schedule."</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="testi" id="testimonials">
+  <p class="tag fi on">Social Proof</p>
+  <h2 class="fi on">How clarity in content <em>changes everything.</em></h2>
+  <p class="testi-sub fi on">Illustrative examples based on common founder challenges and content transformations.</p>
+
+  <div class="testi-grid">
+
+    <div class="card fi on">
+      <p class="card-text">
+      A founder was posting consistently but getting no real traction. 
+      The problem wasn’t effort — it was clarity.
+
+      After refining positioning and rewriting a few posts,
+      the content started attracting the *right audience* 
+      instead of just impressions.
+      </p>
+      <div class="card-auth">
+        <div class="avatar">01</div>
+        <div>
+          <div class="auth-name">Content Transformation</div>
+          <div class="auth-role">Founder-level scenario</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card fi on">
+      <p class="card-text">
+      Raw ideas were there — but they felt scattered.
+
+      By structuring thoughts into clear storytelling posts,
+      the same ideas became engaging, relatable,
+      and easier for people to connect with.
+      </p>
+      <div class="card-auth">
+        <div class="avatar">02</div>
+        <div>
+          <div class="auth-name">Clarity Upgrade</div>
+          <div class="auth-role">Personal brand scenario</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card fi on">
+      <p class="card-text">
+      A LinkedIn profile looked “fine” — but didn’t convert.
+
+      After simplifying messaging and sharpening positioning,
+      the profile started communicating value clearly,
+      leading to more meaningful conversations.
+      </p>
+      <div class="card-auth">
+        <div class="avatar">03</div>
+        <div>
+          <div class="auth-name">Profile Optimization</div>
+          <div class="auth-role">Brand positioning example</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <p class="tag fi on">Let's Work Together</p>
+  <h2 class="fi on">You have the expertise. Let's make <em>LinkedIn feel that way.</em></h2>
+  <p class="contact-sub fi on">If you're a founder or personal brand who's tired of posting and getting nothing back — let's talk. I'll tell you honestly if I can help, and exactly how.</p>
+  <div class="contact-btns fi on">
+    <a href="mailto:nehagangawane2361@gmail.com" class="cbtn fill">Email me directly →</a>
+    <a href="https://linkedin.com/in/neha-gangawane" target="_blank" class="cbtn ghost">Find me on LinkedIn</a>
+  </div>
+  <p class="contact-note fi on">Usually responds within 24 hours · Based in Mumbai, works globally</p>
+</section>
+
+<footer>
+  <div class="foot-l">© 2025 Neha Gangawane · LinkedIn Ghostwriter &amp; Brand Strategist</div>
+  <div class="foot-r">
+    <a href="mailto:nehagangawane2361@gmail.com">Email</a>
+    <a href="https://linkedin.com/in/neha-gangawane" target="_blank">LinkedIn</a>
+    <a href="https://nehagangawane2361-gif.github.io/portfolio/neha_portfolio.html" target="_blank">Data Portfolio</a>
+  </div>
+</footer>
+
+<script>
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('on'),60);});
+},{threshold:0.1});
+document.querySelectorAll('.fi').forEach(el=>obs.observe(el));
+</script>
+
+
+</body></html>
